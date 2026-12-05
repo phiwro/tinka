@@ -38,7 +38,7 @@ header {
 }
 
 .nav {
-  min-height: 100px;
+  min-height: 82px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -74,7 +74,7 @@ nav {
 nav a:hover { color: var(--accent); }
 
 .hero {
-  padding: 95px 0;
+  padding: 58px 0;
   text-align: center;
 }
 
@@ -121,19 +121,19 @@ h2 { font-size: clamp(30px, 4vw, 42px); }
   color: white;
 }
 
-.section { padding: 75px 0; }
+.section { padding: 52px 0; }
 .book-section { background: var(--white); }
 
 .book-layout {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
   align-items: center;
-  gap: 75px;
+  gap: 52px;
 }
 
 .book-placeholder {
   background: #ead7d2;
-  min-height: 430px;
+  min-height: 360px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -145,7 +145,7 @@ h2 { font-size: clamp(30px, 4vw, 42px); }
 
 .book-placeholder div {
   border: 1px solid #b98f89;
-  padding: 45px 20px;
+  padding: 32px 16px;
   width: 100%;
   font-family: 'Playfair Display', serif;
   font-size: 28px;
@@ -210,13 +210,13 @@ h2 { font-size: clamp(30px, 4vw, 42px); }
     font-size: 10px;
   }
 
-  .hero { padding: 65px 0; }
+  .hero { padding: 42px 0; }
 
   .book-layout {
     grid-template-columns: 1fr;
     gap: 35px;
   }
 
-  .book-placeholder { min-height: 350px; }
-  .section { padding: 50px 0; }
+  .book-placeholder { min-height: 300px; }
+  .section { padding: 38px 0; }
 }
